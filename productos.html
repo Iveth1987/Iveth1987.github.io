@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos - PetShop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="perro">
+
+  <!-- IGUAL QUE PERRO.HTML -->
+  <div class="contenido">
+
+    <h1>🛍️ Productos</h1>
+    <p>Todo para tu mascota</p>
+
+    <!-- ===== 1. COMIDA ===== -->
+    <div class="seccion">
+      <div class="titulo-productos titulo-comida"><h2>🦴 Comida / Croquetas</h2></div>
+      <div class="productos">
+
+        <div class="producto" data-categoria="comida">
+          <span class="emoji-grande">🦴</span>
+          <span class="categoria">Perro - Adulto</span>
+          <h3>Croquetas Premium 2kg</h3>
+          <p class="descripcion">Pollo y arroz, para perros adultos de todas las razas.</p>
+          <div class="precio">$250 <span class="precio-viejo">$320</span></div>
+          <span class="oferta">-20% OFERTA</span>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Croquetas Premium 2kg', 250)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="comida">
+          <span class="emoji-grande">🐟</span>
+          <span class="categoria">Gato - Adulto</span>
+          <h3>Croquetas Salmón 1.5kg</h3>
+          <p class="descripcion">Salmón y arroz, para gatos adultos.</p>
+          <div class="precio">$280 <span class="precio-viejo">$350</span></div>
+          <span class="oferta">-20% OFERTA</span>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Croquetas Salmón 1.5kg', 280)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="comida">
+          <span class="emoji-grande">🐶</span>
+          <span class="categoria">Perro - Cachorro</span>
+          <h3>Croquetas Cachorro 2kg</h3>
+          <p class="descripcion">Para cachorros de 2 a 12 meses, con calcio.</p>
+          <div class="precio">$260</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Croquetas Cachorro 2kg', 260)">🛒 Agregar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===== 2. JUGUETES ===== -->
+    <div class="seccion">
+      <div class="titulo-productos titulo-juguetes"><h2>🧸 Juguetes</h2></div>
+      <div class="productos">
+
+        <div class="producto" data-categoria="juguetes">
+          <span class="emoji-grande">🎾</span>
+          <span class="categoria">Perro</span>
+          <h3>Pelota Resistente</h3>
+          <p class="descripcion">Pelota de goma, no se rompe fácil.</p>
+          <div class="precio">$120</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Pelota Resistente', 120)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="juguetes">
+          <span class="emoji-grande">🐭</span>
+          <span class="categoria">Gato</span>
+          <h3>Ratón de Juguete</h3>
+          <p class="descripcion">Con sonido, ideal para gatos.</p>
+          <div class="precio">$90</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Ratón de Juguete', 90)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="juguetes">
+          <span class="emoji-grande">🦴</span>
+          <span class="categoria">Perro</span>
+          <h3>Hueso de Goma</h3>
+          <p class="descripcion">Para morder y limpiar dientes.</p>
+          <div class="precio">$150</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Hueso de Goma', 150)">🛒 Agregar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===== 3. CAMAS ===== -->
+    <div class="seccion">
+      <div class="titulo-productos titulo-camas"><h2>🛏️ Camas</h2></div>
+      <div class="productos">
+
+        <div class="producto" data-categoria="camas">
+          <span class="emoji-grande">🛏️</span>
+          <span class="categoria">Perro / Gato</span>
+          <h3>Cama Suave Redonda</h3>
+          <p class="descripcion">Suave y lavable, tamaño mediano.</p>
+          <div class="precio">$450</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Cama Suave Redonda', 450)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="camas">
+          <span class="emoji-grande">🛌</span>
+          <span class="categoria">Perro Grande</span>
+          <h3>Cama Grande Antisueño</h3>
+          <p class="descripcion">Para perros grandes, con memoria.</p>
+          <div class="precio">$650</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Cama Grande', 650)">🛒 Agregar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===== 4. ROPA ===== -->
+    <div class="seccion">
+      <div class="titulo-productos titulo-ropa"><h2>👕 Ropa</h2></div>
+      <div class="productos">
+
+        <div class="producto" data-categoria="ropa">
+          <span class="emoji-grande">👕</span>
+          <span class="categoria">Perro - Talla M</span>
+          <h3>Suéter Perruno</h3>
+          <p class="descripcion">Calientito para el frío, color rojo.</p>
+          <div class="precio">$220</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Suéter Perruno', 220)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="ropa">
+          <span class="emoji-grande">🦺</span>
+          <span class="categoria">Perro / Gato</span>
+          <h3>Chaleco Impermeable</h3>
+          <p class="descripcion">Para la lluvia, no se moja.</p>
+          <div class="precio">$280</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Chaleco Impermeable', 280)">🛒 Agregar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===== 5. CORREAS Y COLLARES ===== -->
+    <div class="seccion">
+      <div class="titulo-productos titulo-correas"><h2>🦮 Correas y Collares</h2></div>
+      <div class="productos">
+
+        <div class="producto" data-categoria="correas">
+          <span class="emoji-grande">🦮</span>
+          <span class="categoria">Perro</span>
+          <h3>Correa Resistente 1.5m</h3>
+          <p class="descripcion">No se rompe, agarre cómodo.</p>
+          <div class="precio">$180</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Correa Resistente 1.5m', 180)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="correas">
+          <span class="emoji-grande">🔗</span>
+          <span class="categoria">Perro / Gato</span>
+          <h3>Collar con Placa</h3>
+          <p class="descripcion">Con tu nombre y teléfono grabado.</p>
+          <div class="precio">$150</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Collar con Placa', 150)">🛒 Agregar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===== 6. PREMIOS Y SNACKS ===== -->
+    <div class="seccion">
+      <div class="titulo-productos titulo-premios"><h2>🦴 Premios y Snacks</h2></div>
+      <div class="productos">
+
+        <div class="producto" data-categoria="premios">
+          <span class="emoji-grande">🍪</span>
+          <span class="categoria">Perro</span>
+          <h3>Galletas Premio x10</h3>
+          <p class="descripcion">Ideales para entrenar, sabor pollo.</p>
+          <div class="precio">$80</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Galletas Premio x10', 80)">🛒 Agregar</button>
+        </div>
+
+        <div class="producto" data-categoria="premios">
+          <span class="emoji-grande">🐟</span>
+          <span class="categoria">Gato</span>
+          <h3>Sticks de Salmón</h3>
+          <p class="descripcion">Premio suave para gatos.</p>
+          <div class="precio">$95</div>
+          <button class="btn-comprar" onclick="agregarAlCarrito('Sticks de Salmón', 95)">🛒 Agregar</button>
+        </div>
+
+      </div>
+    </div>
+
+    <a href="index.html" class="volver">← Volver al inicio</a>
+
+  </div>
+<!-- CARRITO - Ponlo al final de tu productos.html -->
+<div id="carrito-flotante" style="position:fixed; bottom:20px; right:20px; background:white; padding:15px; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.2); width:300px; z-index:1000;">
+  <h3>🛒 Carrito (<span id="contador-carrito">0</span>)</h3>
+  <div id="lista-carrito">
+    <p>Tu carrito está vacío</p>
+  </div>
+  <hr>
+  <p><strong>Total: <span id="total-carrito">$0</span></strong></p>
+  <button onclick="comprar()" style="background:#25D366; color:white; border:none; padding:12px; width:100%; border-radius:10px; font-weight:bold; cursor:pointer;">💬 Comprar por WhatsApp</button>
+  <button onclick="vaciarCarrito()" style="background:#eee; border:none; padding:8px; width:100%; border-radius:10px; margin-top:8px; cursor:pointer;">Vaciar</button>
+</div>
+
+<script src="carrito.js"></script>
+</body>
+</html>
+</body>
+</html>

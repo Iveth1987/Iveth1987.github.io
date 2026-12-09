@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - PetShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+<main>
+    <h1 style="text-align:center;">📞 Contáctanos</h1>
+
+    <form id="formContacto" class="contacto-form" action="https://formsubmit.co/TU-CORREO@gmail.com" method="POST">
+      
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_subject" value="Nuevo mensaje de PetShop">
+      <input type="hidden" name="_next" value="gracias.html">
+
+      <h2>✉️ Mándanos un mensaje</h2>
+
+      <label for="nombre">Tu nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Ej: María López" required>
+
+      <label for="correo">Tu correo:</label>
+      <input type="email" id="correo" name="correo" placeholder="Ej: maria@gmail.com" required>
+
+      <label for="telefono">Teléfono / WhatsApp:</label>
+      <input type="tel" id="telefono" name="telefono" placeholder="Ej: 744 123 4567">
+
+      <label for="mascota">¿Qué mascota tienes?</label>
+      <select id="mascota" name="mascota">
+        <option>🐕 Perro</option>
+        <option>🐈 Gato</option>
+        <option>🐰 Conejo</option>
+        <option>🐹 Hámster</option>
+        <option>🐦 Pájaro</option>
+        <option>🐠 Pez</option>
+        <option>Otra</option>
+      </select>
+
+      <label for="asunto">¿Qué necesitas?</label>
+      <select id="asunto" name="asunto">
+        <option>🛁 Agendar baño</option>
+        <option>✂️ Agendar corte de pelo</option>
+        <option>🩺 Cita veterinaria</option>
+        <option>💉 Vacunación</option>
+        <option>🚶 Paseo diario</option>
+        <option>🏠 Guardería</option>
+        <option>🛍️ Pregunta de producto</option>
+        <option>💬 Otra duda</option>
+      </select>
+
+      <label for="mensaje">Tu mensaje:</label>
+      <textarea id="mensaje" name="mensaje" placeholder="Hola, quiero agendar..." required></textarea>
+
+      <div class="botones-contacto">
+        <button type="submit" class="btn-correo">📩 Enviar por Correo</button>
+        <button type="button" id="btnWhatsapp" class="btn-whatsapp">💬 Enviar por WhatsApp</button>
+      </div>
+      <p class="nota-contacto">Elige cómo prefieres contactarnos 🐾</p>
+    </form>
+
+    <div style="text-align:center; margin:20px;">
+      <a href="index.html">← Volver al inicio</a>
+    </div>
+  </main>
+
+  <script>
+    // WHATSAPP
+    document.getElementById('btnWhatsapp').addEventListener('click', function(){
+      var miNumero = "527441234567";
+      var nombre = document.getElementById('nombre').value.trim();
+      var correo = document.getElementById('correo').value.trim();
+      var telefono = document.getElementById('telefono').value.trim();
+      var mascota = document.getElementById('mascota').value;
+      var asunto = document.getElementById('asunto').value;
+      var mensaje = document.getElementById('mensaje').value.trim();
+
+      if(nombre === "" || mensaje === ""){
+        alert("Porfa llena tu nombre y tu mensaje");
+        return;
+      }
+      var texto = "Hola PetShop 🐾\n\nMe llamo: " + nombre + "\nMi correo: " + correo + "\nMi telefono: " + telefono + "\nMascota: " + mascota + "\nNecesito: " + asunto + "\n\nMensaje: " + mensaje;
+      var url = "https://wa.me/" + miNumero + "?text=" + encodeURIComponent(texto);
+      window.open(url, "_blank");
+    });
+
+    // SELECCIONAR SERVICIO AUTOMATICO
+    const params = new URLSearchParams(window.location.search);
+    const servicio = params.get('servicio');
+    if (servicio === 'bano') document.getElementById('asunto').value = '🛁 Agendar baño';
+    if (servicio === 'corte') document.getElementById('asunto').value = '✂️ Agendar corte de pelo';
+    if (servicio === 'veterinaria') document.getElementById('asunto').value = '🩺 Cita veterinaria';
+    if (servicio === 'vacunas') document.getElementById('asunto').value = '💉 Vacunación';
+    if (servicio === 'paseo') document.getElementById('asunto').value = '🚶 Paseo diario';
+    if (servicio === 'guarderia') document.getElementById('asunto').value = '🏠 Guardería';
+  </script>
+
+</body>
+</html>
